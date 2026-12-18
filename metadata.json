@@ -1,0 +1,6 @@
+{
+  "name": "AppSurfix",
+  "description": "Discover. Download. Enjoy. A premium Android APK download platform featuring SHA-256 file checksums, clean category discovery, and a secure Supabase-powered admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

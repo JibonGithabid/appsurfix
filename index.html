@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AppSurfix – Discover. Download. Enjoy. Android APK Platform</title>
+    <meta
+      name="description"
+      content="Discover, verify, and download Android APK releases with SHA-256 checksums, clean version history, and clear developer details on AppSurfix."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AppSurfix" />
+    <meta property="og:title" content="AppSurfix – Discover. Download. Enjoy. Android APK Platform" />
+    <meta
+      property="og:description"
+      content="Discover, verify, and download Android APK releases with SHA-256 checksums, clean version history, and clear developer details on AppSurfix."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AppSurfix – Discover. Download. Enjoy. Android APK Platform" />
+    <meta
+      name="twitter:description"
+      content="Discover, verify, and download Android APK releases with SHA-256 checksums, clean version history, and clear developer details on AppSurfix."
+    />
+    <meta name="theme-color" content="#070D19" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('appsurfix-theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json" id="appsurfix-base-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "AppSurfix",
+        "alternateName": "AppSurfix APK Platform",
+        "description": "Discover, verify, and download Android APK releases with SHA-256 checksums and clear developer information.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#070D19] dark:text-slate-100 antialiased selection:bg-blue-600/20 selection:text-blue-600 dark:selection:text-blue-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
